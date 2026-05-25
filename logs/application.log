@@ -1,0 +1,320 @@
+2026-05-25T15:03:19.776+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : Starting Session09It211Bai1Application using Java 17.0.12 with PID 21756 (D:\RA_Java_WebServices\Session09_IT211_Bai1\build\classes\java\main started by h in D:\RA_Java_WebServices\Session09_IT211_Bai1)
+2026-05-25T15:03:19.781+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T15:03:19.832+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-25T15:03:19.832+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-25T15:03:20.427+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-25T15:03:20.429+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-05-25T15:03:20.458+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface com.example.session09_it211_bai1.repository.CartItemRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2026-05-25T15:03:20.458+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 23 ms. Found 0 JDBC repository interfaces.
+2026-05-25T15:03:20.470+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-25T15:03:20.471+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T15:03:20.491+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 16 ms. Found 1 JPA repository interface.
+2026-05-25T15:03:21.248+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-25T15:03:21.263+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-25T15:03:21.263+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-25T15:03:21.303+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1469 ms
+2026-05-25T15:03:21.462+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-25T15:03:21.537+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-25T15:03:21.973+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25T15:03:22.005+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-25T15:03:22.340+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@10a24689
+2026-05-25T15:03:22.342+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-25T15:03:22.390+07:00  WARN 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25T15:03:22.405+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ss09_bai1?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 9.7
+	Default catalog/schema: ss09_bai1/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-25T15:03:23.129+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-25T15:03:23.223+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:03:23.323+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-25T15:03:23.587+07:00  WARN 21756 --- [Session09_IT211_Bai1] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25T15:03:24.030+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-25T15:03:24.034+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : Started Session09It211Bai1Application in 4.728 seconds (process running for 5.593)
+2026-05-25T15:06:44.850+07:00  INFO 21756 --- [Session09_IT211_Bai1] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-05-25T15:06:44.850+07:00  INFO 21756 --- [Session09_IT211_Bai1] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-25T15:06:45.008+07:00  INFO 21756 --- [Session09_IT211_Bai1] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-25T15:06:45.008+07:00  INFO 21756 --- [Session09_IT211_Bai1] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:06:45.024+07:00  INFO 21756 --- [Session09_IT211_Bai1] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-25T15:06:45.041+07:00  INFO 21756 --- [Session09_IT211_Bai1] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-25T15:06:45.119+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : Starting Session09It211Bai1Application using Java 17.0.12 with PID 21756 (D:\RA_Java_WebServices\Session09_IT211_Bai1\build\classes\java\main started by h in D:\RA_Java_WebServices\Session09_IT211_Bai1)
+2026-05-25T15:06:45.119+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T15:06:45.271+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-25T15:06:45.273+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-05-25T15:06:45.273+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface com.example.session09_it211_bai1.repository.CartItemRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2026-05-25T15:06:45.273+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 2 ms. Found 0 JDBC repository interfaces.
+2026-05-25T15:06:45.279+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-25T15:06:45.279+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T15:06:45.283+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 4 ms. Found 1 JPA repository interface.
+2026-05-25T15:06:45.392+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-25T15:06:45.394+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-25T15:06:45.394+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-25T15:06:45.411+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 283 ms
+2026-05-25T15:06:45.476+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-25T15:06:45.537+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25T15:06:45.539+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-05-25T15:06:45.539+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4f088fbe
+2026-05-25T15:06:45.555+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-05-25T15:06:45.555+07:00  WARN 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25T15:06:45.555+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ss09_bai1?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 9.7
+	Default catalog/schema: ss09_bai1/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-25T15:06:45.587+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-25T15:06:45.614+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:06:45.772+07:00  WARN 21756 --- [Session09_IT211_Bai1] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25T15:06:46.059+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-25T15:06:46.063+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : Started Session09It211Bai1Application in 0.973 seconds (process running for 207.622)
+2026-05-25T15:06:46.064+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-05-25T15:07:26.970+07:00  INFO 21756 --- [Session09_IT211_Bai1] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-25T15:07:26.975+07:00  INFO 21756 --- [Session09_IT211_Bai1] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-25T15:07:26.976+07:00  INFO 21756 --- [Session09_IT211_Bai1] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-05-25T15:07:26.998+07:00  WARN 21756 --- [Session09_IT211_Bai1] [http-nio-8080-exec-1] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
+2026-05-25T15:07:45.718+07:00  WARN 21756 --- [Session09_IT211_Bai1] [http-nio-8080-exec-3] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
+2026-05-25T15:07:54.591+07:00  INFO 21756 --- [Session09_IT211_Bai1] [http-nio-8080-exec-4] c.e.s.aspect.LoggingAspect               : Request tới API AddToCart: User=U01, Product=P123, Qty=2
+2026-05-25T15:13:34.949+07:00  INFO 21756 --- [Session09_IT211_Bai1] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-05-25T15:13:34.953+07:00  INFO 21756 --- [Session09_IT211_Bai1] [Thread-5] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-25T15:13:35.160+07:00  INFO 21756 --- [Session09_IT211_Bai1] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-25T15:13:35.164+07:00  INFO 21756 --- [Session09_IT211_Bai1] [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:13:35.164+07:00  INFO 21756 --- [Session09_IT211_Bai1] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-05-25T15:13:35.171+07:00  INFO 21756 --- [Session09_IT211_Bai1] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-05-25T15:13:35.255+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : Starting Session09It211Bai1Application using Java 17.0.12 with PID 21756 (D:\RA_Java_WebServices\Session09_IT211_Bai1\build\classes\java\main started by h in D:\RA_Java_WebServices\Session09_IT211_Bai1)
+2026-05-25T15:13:35.255+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T15:13:35.428+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-25T15:13:35.428+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-05-25T15:13:35.435+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface com.example.session09_it211_bai1.repository.CartItemRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2026-05-25T15:13:35.435+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 5 ms. Found 0 JDBC repository interfaces.
+2026-05-25T15:13:35.435+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-25T15:13:35.435+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T15:13:35.442+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 1 JPA repository interface.
+2026-05-25T15:13:35.579+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-25T15:13:35.579+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-25T15:13:35.579+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-25T15:13:35.602+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 347 ms
+2026-05-25T15:13:35.664+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-25T15:13:35.712+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25T15:13:35.712+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-05-25T15:13:35.733+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3a8cab0c
+2026-05-25T15:13:35.733+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-05-25T15:13:35.733+07:00  WARN 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25T15:13:35.733+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ss09_bai1?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 9.7
+	Default catalog/schema: ss09_bai1/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-25T15:13:35.779+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-25T15:13:35.791+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:13:35.963+07:00  WARN 21756 --- [Session09_IT211_Bai1] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25T15:13:36.310+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-25T15:13:36.310+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : Started Session09It211Bai1Application in 1.084 seconds (process running for 617.873)
+2026-05-25T15:13:36.316+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-05-25T15:14:59.807+07:00  INFO 21756 --- [Session09_IT211_Bai1] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (0 additions, 2 deletions, 0 modifications)
+2026-05-25T15:14:59.807+07:00  INFO 21756 --- [Session09_IT211_Bai1] [Thread-9] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-25T15:15:00.005+07:00  INFO 21756 --- [Session09_IT211_Bai1] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-25T15:15:00.007+07:00  INFO 21756 --- [Session09_IT211_Bai1] [Thread-9] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:15:00.008+07:00  INFO 21756 --- [Session09_IT211_Bai1] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2026-05-25T15:15:00.014+07:00  INFO 21756 --- [Session09_IT211_Bai1] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2026-05-25T15:15:00.098+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : Starting Session09It211Bai1Application using Java 17.0.12 with PID 21756 (D:\RA_Java_WebServices\Session09_IT211_Bai1\build\classes\java\main started by h in D:\RA_Java_WebServices\Session09_IT211_Bai1)
+2026-05-25T15:15:00.098+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T15:15:00.208+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-25T15:15:00.208+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-05-25T15:15:00.208+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface com.example.session09_it211_bai1.repository.CartItemRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2026-05-25T15:15:00.208+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 3 ms. Found 0 JDBC repository interfaces.
+2026-05-25T15:15:00.215+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-25T15:15:00.215+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T15:15:00.221+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 4 ms. Found 1 JPA repository interface.
+2026-05-25T15:15:00.334+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-25T15:15:00.334+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-25T15:15:00.334+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-25T15:15:00.362+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 264 ms
+2026-05-25T15:15:00.410+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-25T15:15:00.452+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25T15:15:00.452+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-05-25T15:15:00.465+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2d03a2e4
+2026-05-25T15:15:00.465+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-05-25T15:15:00.471+07:00  WARN 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25T15:15:00.473+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ss09_bai1?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 9.7
+	Default catalog/schema: ss09_bai1/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-25T15:15:00.496+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-25T15:15:00.500+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:15:00.652+07:00  WARN 21756 --- [Session09_IT211_Bai1] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25T15:15:00.977+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-25T15:15:00.980+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : Started Session09It211Bai1Application in 0.91 seconds (process running for 702.539)
+2026-05-25T15:15:00.981+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-05-25T15:15:02.385+07:00  INFO 21756 --- [Session09_IT211_Bai1] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (2 additions, 0 deletions, 0 modifications)
+2026-05-25T15:15:02.387+07:00  INFO 21756 --- [Session09_IT211_Bai1] [Thread-13] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-25T15:15:02.504+07:00  INFO 21756 --- [Session09_IT211_Bai1] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-25T15:15:02.507+07:00  INFO 21756 --- [Session09_IT211_Bai1] [Thread-13] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:15:02.507+07:00  INFO 21756 --- [Session09_IT211_Bai1] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
+2026-05-25T15:15:02.511+07:00  INFO 21756 --- [Session09_IT211_Bai1] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+2026-05-25T15:15:02.561+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : Starting Session09It211Bai1Application using Java 17.0.12 with PID 21756 (D:\RA_Java_WebServices\Session09_IT211_Bai1\build\classes\java\main started by h in D:\RA_Java_WebServices\Session09_IT211_Bai1)
+2026-05-25T15:15:02.562+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T15:15:02.642+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-25T15:15:02.642+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-05-25T15:15:02.646+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface com.example.session09_it211_bai1.repository.CartItemRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2026-05-25T15:15:02.646+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 2 ms. Found 0 JDBC repository interfaces.
+2026-05-25T15:15:02.649+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-25T15:15:02.649+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T15:15:02.653+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 3 ms. Found 1 JPA repository interface.
+2026-05-25T15:15:02.720+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-25T15:15:02.721+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-25T15:15:02.721+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-25T15:15:02.733+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 170 ms
+2026-05-25T15:15:02.765+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-25T15:15:02.786+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25T15:15:02.787+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2026-05-25T15:15:02.795+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6bbda461
+2026-05-25T15:15:02.795+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2026-05-25T15:15:02.795+07:00  WARN 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25T15:15:02.796+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ss09_bai1?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 9.7
+	Default catalog/schema: ss09_bai1/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-25T15:15:02.817+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-25T15:15:02.825+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:15:02.902+07:00  WARN 21756 --- [Session09_IT211_Bai1] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25T15:15:03.049+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-25T15:15:03.051+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : Started Session09It211Bai1Application in 0.505 seconds (process running for 704.61)
+2026-05-25T15:15:03.051+07:00  INFO 21756 --- [Session09_IT211_Bai1] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-05-25T15:15:29.594+07:00  INFO 21756 --- [Session09_IT211_Bai1] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-25T15:15:29.702+07:00  INFO 21756 --- [Session09_IT211_Bai1] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-25T15:15:29.703+07:00  INFO 21756 --- [Session09_IT211_Bai1] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:15:29.704+07:00  INFO 21756 --- [Session09_IT211_Bai1] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2026-05-25T15:15:29.708+07:00  INFO 21756 --- [Session09_IT211_Bai1] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
+2026-05-25T15:15:32.239+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : Starting Session09It211Bai1Application using Java 17.0.12 with PID 18892 (D:\RA_Java_WebServices\Session09_IT211_Bai1\build\classes\java\main started by h in D:\RA_Java_WebServices\Session09_IT211_Bai1)
+2026-05-25T15:15:32.242+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T15:15:32.276+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-25T15:15:32.276+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-25T15:15:32.733+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-25T15:15:32.734+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-05-25T15:15:32.758+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface com.example.session09_it211_bai1.repository.CartItemRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2026-05-25T15:15:32.759+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 20 ms. Found 0 JDBC repository interfaces.
+2026-05-25T15:15:32.769+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-25T15:15:32.770+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T15:15:32.786+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13 ms. Found 1 JPA repository interface.
+2026-05-25T15:15:33.306+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-25T15:15:33.316+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-25T15:15:33.317+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-25T15:15:33.348+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1072 ms
+2026-05-25T15:15:33.497+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-25T15:15:33.540+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-25T15:15:33.898+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25T15:15:33.923+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-25T15:15:34.142+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5d21f8e4
+2026-05-25T15:15:34.144+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-25T15:15:34.182+07:00  WARN 18892 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25T15:15:34.196+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ss09_bai1?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 9.7
+	Default catalog/schema: ss09_bai1/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-25T15:15:34.831+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-25T15:15:34.871+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:15:34.962+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-25T15:15:35.177+07:00  WARN 18892 --- [Session09_IT211_Bai1] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25T15:15:35.595+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-25T15:15:35.599+07:00  INFO 18892 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : Started Session09It211Bai1Application in 3.688 seconds (process running for 4.249)
+2026-05-25T15:15:42.882+07:00  INFO 18892 --- [Session09_IT211_Bai1] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-25T15:15:42.882+07:00  INFO 18892 --- [Session09_IT211_Bai1] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-25T15:15:42.883+07:00  INFO 18892 --- [Session09_IT211_Bai1] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-05-25T15:17:13.361+07:00  INFO 18892 --- [Session09_IT211_Bai1] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-25T15:17:13.464+07:00  INFO 18892 --- [Session09_IT211_Bai1] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-25T15:17:13.468+07:00  INFO 18892 --- [Session09_IT211_Bai1] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:17:13.470+07:00  INFO 18892 --- [Session09_IT211_Bai1] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-25T15:17:13.477+07:00  INFO 18892 --- [Session09_IT211_Bai1] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-25T15:56:00.158+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : Starting Session09It211Bai1Application using Java 17.0.12 with PID 11176 (D:\RA_Java_WebServices\Session10_IT211_Bai1\build\classes\java\main started by h in D:\RA_Java_WebServices\Session10_IT211_Bai1)
+2026-05-25T15:56:00.163+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T15:56:00.243+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-25T15:56:00.243+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-25T15:56:00.834+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-25T15:56:00.836+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-05-25T15:56:00.867+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface com.example.session09_it211_bai1.repository.CartItemRepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2026-05-25T15:56:00.868+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 24 ms. Found 0 JDBC repository interfaces.
+2026-05-25T15:56:00.881+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-25T15:56:00.881+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T15:56:00.907+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 21 ms. Found 1 JPA repository interface.
+2026-05-25T15:56:01.474+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-25T15:56:01.485+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-25T15:56:01.485+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-25T15:56:01.518+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1274 ms
+2026-05-25T15:56:01.674+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-25T15:56:01.742+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-25T15:56:02.164+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25T15:56:02.199+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-25T15:56:02.545+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@8fb1cb5
+2026-05-25T15:56:02.547+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-25T15:56:02.591+07:00  WARN 11176 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25T15:56:02.607+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ss09_bai1?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 9.7
+	Default catalog/schema: ss09_bai1/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-25T15:56:03.342+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-25T15:56:03.392+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:56:03.493+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-25T15:56:03.737+07:00  WARN 11176 --- [Session09_IT211_Bai1] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25T15:56:04.188+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-25T15:56:04.193+07:00  INFO 11176 --- [Session09_IT211_Bai1] [restartedMain] c.e.s.Session09It211Bai1Application      : Started Session09It211Bai1Application in 4.472 seconds (process running for 5.277)
+2026-05-25T15:56:13.434+07:00  INFO 11176 --- [Session09_IT211_Bai1] [http-nio-8080-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-25T15:56:13.440+07:00  INFO 11176 --- [Session09_IT211_Bai1] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-25T15:56:13.441+07:00  INFO 11176 --- [Session09_IT211_Bai1] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-25T15:56:13.677+07:00  INFO 11176 --- [Session09_IT211_Bai1] [http-nio-8080-exec-3] c.e.s.aspect.LoggingAspect               : Request tới API AddToCart: User=U01, Product=P123, Qty=2
+2026-05-25T15:58:54.415+07:00  INFO 11176 --- [Session09_IT211_Bai1] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-25T15:58:54.522+07:00  INFO 11176 --- [Session09_IT211_Bai1] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-25T15:58:54.525+07:00  INFO 11176 --- [Session09_IT211_Bai1] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:58:54.527+07:00  INFO 11176 --- [Session09_IT211_Bai1] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-25T15:58:54.536+07:00  INFO 11176 --- [Session09_IT211_Bai1] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
